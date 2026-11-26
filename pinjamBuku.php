@@ -37,7 +37,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST" && isset($_POST["pinjam_buku"])) {
         mysqli_stmt_bind_param($upd, "i", $idBuku);
 
         if (mysqli_stmt_execute($ins) && mysqli_stmt_execute($upd)) {
-            $pesan = "Pengajuan peminjaman "" . $buku["judul_buku"] . "" berhasil. Silakan tunggu petugas menyiapkan buku!";
+            $pesan = "Pengajuan peminjaman " . $buku["judul_buku"] . " berhasil. Silakan tunggu petugas menyiapkan buku!";
         } else {
             $error = "Gagal memproses peminjaman, coba lagi.";
         }
