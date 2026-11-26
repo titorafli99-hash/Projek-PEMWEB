@@ -1,16 +1,9 @@
 <?php
-session_start();
+include "koneksi.php";
 
-if (isset($_SESSION['login'])) {
-    if ($_SESSION['role'] === 'petugas') {
-        header("Location: petugas/dashboard.php");
-        exit;
-    } else {
-        header("Location: pengunjung/beranda.php");
-        exit;
-    }
+if (isset($_SESSION["user_role"]) && $_SESSION["user_role"] === "petugas") {
+    header("Location: dashboard.php");
+} else {
+    header("Location: beranda.php");
 }
-
-header("Location: auth/login.php");
 exit;
-?>
