@@ -1,11 +1,13 @@
 <?php
 $nim_mhs  = "123250054";
 $nama_mhs = "Fariz Syahreza Khoiru";
+$nim_mhs1  = "123250182";
+$nama_mhs1 = "Petir Bani Purambono";
 ?>
     <section>
         <div class="container py-4 border-top mt-5">
             <div class="text-end text-muted small">
-                © <?= $nim_mhs ?> - <?= $nama_mhs ?>
+                © <?= $nim_mhs ?> - <?= $nama_mhs ?> | <?= $nim_mhs1 ?> - <?= $nama_mhs1 ?>
             </div>
         </div>
     </section>
